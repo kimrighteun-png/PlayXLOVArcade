@@ -699,3 +699,16 @@ document.addEventListener('pointerdown', () => {
         }
     }
 });
+
+
+
+
+
+// Полностью блокируем меню «Скачать / Скопировать» при долгом нажатии на телефоне
+document.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+}, { passive: false });
+
+document.addEventListener('dragstart', (e) => {
+    e.preventDefault();
+});
